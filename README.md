@@ -3,7 +3,6 @@
 
 A lightweight liquid-glass island for Windows. It sits at the top (or side) of your screen and shows what's playing, controls your music and keeps a few handy tools close.
 
-<img src="icon.png" width="96" alt="Glass Island icon">
 
 ## Features
 
